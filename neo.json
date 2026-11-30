@@ -1,1 +1,8 @@
-{"subscription_url": "http://217.24.170.234:45053/7qv37i4j9gfczq9u/cW3tJJfgZv0ope5s", "configs": []}
+{
+  "subscription_url": "https://cdn-usa.sync-bridge.ir:2096/sub/uqm1n9onla9qpm9c",
+  "configs": [
+    "vless://...",
+    "vmess://...",
+    "trojan://..."
+  ]
+}
