@@ -1,7 +1,7 @@
 {
   "subscription_url": "https://cdn-usa.sync-bridge.ir:2096/sub/uqm1n9onla9qpm9c",
   "configs": [
-    "vless://019e7ac5-9c64-4266-8168-c0e597988c6f@217.24.170.234:45049?security=none&encryption=none&headerType=none&type=tcp#%F0%9F%87%BA%F0%9F%87%A6",
-    "hysteria2://5sjt0623oskbshh1@aws.sweden.sync-bridge.ir:405?security=tls&obfs=salamander&obfs-password=p13mhaxl1aty4o7l&insecure=0&sni=aws.sweden.sync-bridge.ir#%F0%9F%87%B8%F0%9F%87%AA"
+    "vless://713282f0-c6fe-47bb-ae4f-5a535da6ffff@aws.sweden.sync-bridge.ir:108?security=none&encryption=none&headerType=none&type=tcp#%F0%9F%87%B8%F0%9F%87%AA",
+    ""
   ]
 }
