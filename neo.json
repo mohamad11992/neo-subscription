@@ -2,6 +2,6 @@
   "subscription_url": "",
   "configs": [
     "vless://1cdd3411-b017-433e-800d-22ae21d0e80b@d2x7370ivgld4b.cloudfront.net:443?path=%2Faws&security=tls&encryption=none&insecure=0&host=d2x7370ivgld4b.cloudfront.net&fp=chrome&type=ws&allowInsecure=0&sni=d2x7370ivgld4b.cloudfront.net#%F0%9F%87%BA%F0%9F%87%B8",
-    ""
+    "vmess://eyJhZGQiOiJhd3Muc3dlZGVuLnN5bmMtYnJpZGdlLmlyIiwiYWlkIjoiMCIsImFscG4iOiJoMixodHRwLzEuMSIsImZwIjoiY2hyb21lIiwiaG9zdCI6ImF3cy5zd2VkZW4uc3luYy1icmlkZ2UuaXIiLCJpZCI6IjcxMzI4MmYwLWM2ZmUtNDdiYi1hZTRmLTVhNTM1ZGE2ZmZmZiIsImluc2VjdXJlIjoiMCIsIm5ldCI6Imh0dHB1cGdyYWRlIiwicGF0aCI6Ii9hZG1pbiIsInBjcyI6IiIsInBvcnQiOiI0NDMiLCJwcyI6IvCfh7jwn4eqIiwic2N5IjoiYXV0byIsInNuaSI6ImF3cy5zd2VkZW4uc3luYy1icmlkZ2UuaXIiLCJ0bHMiOiJ0bHMiLCJ0eXBlIjoiLS0tIiwidiI6IjIiLCJ2Y24iOiIifQ=="
   ]
 }
