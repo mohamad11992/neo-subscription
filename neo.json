@@ -1,7 +1,7 @@
 {
-  "subscription_url": "https://cdn-usa.sync-bridge.ir:2096/sub/uqm1n9onla9qpm9c",
+  "subscription_url": "",
   "configs": [
-    "vless://1cdd3411-b017-433e-800d-22ae21d0e80b@d2x7370ivgld4b.cloudfront.net:443?path=%2Faws&security=tls&encryption=none&insecure=0&host=d2x7370ivgld4b.cloudfront.net&fp=chrome&type=ws&allowInsecure=0&sni=d2x7370ivgld4b.cloudfront.net#%F0%9F%87%BA%F0%9F%87%B8%20cdn-cloudfront-%E2%80%8C",
+    "vless://1cdd3411-b017-433e-800d-22ae21d0e80b@d2x7370ivgld4b.cloudfront.net:443?path=%2Faws&security=tls&encryption=none&insecure=0&host=d2x7370ivgld4b.cloudfront.net&fp=chrome&type=ws&allowInsecure=0&sni=d2x7370ivgld4b.cloudfront.net#%F0%9F%87%BA%F0%9F%87%B8",
     ""
   ]
 }
