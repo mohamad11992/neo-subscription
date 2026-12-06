@@ -1,7 +1,7 @@
 {
   "subscription_url": "",
   "configs": [
-    "trojan://cfi6itlup5nusv3q@[2606:4700:d0::a29f:c008]:443?mode=auto&path=%2Fclod&security=tls&extra=%7B%22mode%22%3A%22auto%22%2C%22xPaddingBytes%22%3A%22100-1000%22%7D&insecure=0&host=goled.awsclod.ir&fp=chrome&type=xhttp&allowInsecure=0&sni=goled.awsclod.ir#%F0%9F%87%B8%F0%9F%87%AA",
+    "trojan://wuij0mwcdo45gq0c@[2606:4700:d0::a29f:c008]:443?mode=auto&path=%2Fcloud&security=tls&extra=%7B%22mode%22%3A%22auto%22%2C%22xPaddingBytes%22%3A%22100-1000%22%7D&insecure=0&host=getr.awsclod.ir&fp=chrome&type=xhttp&allowInsecure=0&sni=getr.awsclod.ir#%F0%9F%87%B8%F0%9F%87%AA",
     "",
     ""
   ]
